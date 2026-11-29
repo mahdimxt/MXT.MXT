@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1c">
+
+  <title>ورود | MXT Chat</title>
+
+  <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+  <main class="auth-container">
+
+    <section class="auth-card">
+
+      <div class="brand">
+        <div class="brand-logo">M</div>
+        <h1>MXT <span>CHAT</span></h1>
+        <p>ارتباطی ساده، سریع و امن</p>
+      </div>
+
+      <div class="auth-tabs">
+        <button type="button" class="tab active" id="loginTab">
+          ورود
+        </button>
+
+        <button type="button" class="tab" id="registerTab">
+          ثبت‌نام
+        </button>
+      </div>
+
+      <form id="authForm">
+
+        <div class="input-group">
+          <label for="email">ایمیل</label>
+
+          <input
+            type="email"
+            id="email"
+            placeholder="example@email.com"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <div class="input-group">
+          <label for="password">رمز عبور</label>
+
+          <div class="password-wrapper">
+            <input
+              type="password"
+              id="password"
+              placeholder="رمز عبور خود را وارد کنید"
+              autocomplete="current-password"
+              minlength="6"
+              required
+            >
+
+            <button
+              type="button"
+              id="togglePassword"
+              class="password-toggle"
+              aria-label="نمایش رمز عبور"
+            >
+              ◉
+            </button>
+          </div>
+        </div>
+
+        <div class="input-group confirm-group" id="confirmGroup" hidden>
+          <label for="confirmPassword">تکرار رمز عبور</label>
+
+          <input
+            type="password"
+            id="confirmPassword"
+            placeholder="رمز عبور را دوباره وارد کنید"
+            autocomplete="new-password"
+            minlength="6"
+          >
+        </div>
+
+        <button type="submit" id="submitBtn" class="submit-btn">
+          ورود به حساب
+        </button>
+
+      </form>
+
+      <div id="messageBox" class="message-box" role="status"></div>
+
+      <div class="auth-footer">
+        <span>ساخته شده با</span>
+        <strong>MXT</strong>
+      </div>
+
+    </section>
+
+  </main>
+
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>
