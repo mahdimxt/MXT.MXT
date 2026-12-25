@@ -7,27 +7,36 @@
 body {
 font-family: Tahoma, Arial, sans-serif;
 background: #09090f;
-color: white;
+color: #ffffff;
 min-height: 100vh;
 }
 
 header {
 text-align: center;
-padding: 50px 20px;
-background: linear-gradient(135deg, #17172d, #292956);
+padding: 55px 20px;
+background: linear-gradient(
+135deg,
+#170b35,
+#17174d,
+#09090f
+);
+border-bottom: 2px solid #6c35ff;
 }
 
 header h1 {
-font-size: 32px;
-margin-bottom: 12px;
+font-size: 38px;
+font-weight: bold;
+letter-spacing: 3px;
+color: #a78bfa;
 }
 
 header p {
-color: #bdbdd5;
+margin-top: 15px;
+color: #c4b5fd;
 }
 
 main {
-padding: 30px 20px;
+padding: 35px 20px;
 }
 
 .card {
@@ -35,30 +44,37 @@ max-width: 500px;
 margin: auto;
 padding: 30px 20px;
 background: #171722;
-border: 1px solid #303044;
-border-radius: 20px;
+border: 1px solid #39304f;
+border-radius: 22px;
 text-align: center;
+box-shadow: 0 0 25px #6c35ff20;
 }
 
 .card h2 {
-margin-bottom: 15px;
+margin-bottom: 18px;
+color: #c4b5fd;
 }
 
 .card p {
-color: #c5c5d5;
 line-height: 2;
+color: #c5c5d5;
 }
 
 button {
 display: block;
 width: 100%;
-padding: 15px;
+padding: 16px;
 margin-top: 20px;
 border: none;
-border-radius: 12px;
-background: #6c63ff;
+border-radius: 13px;
+background: linear-gradient(
+135deg,
+#9333ea,
+#4f46e5
+);
 color: white;
-font-size: 16px;
+font-size: 17px;
+font-weight: bold;
 cursor: pointer;
 }
 
@@ -76,6 +92,6 @@ margin-top: 15px;
 
 footer {
 text-align: center;
-padding: 25px;
-color: #888899;
+padding: 30px;
+color: #77778c;
 }
